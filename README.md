@@ -5,9 +5,9 @@
 <p align="center"><img src="assets/projects.svg" width="100%" alt="Projects"></p>
 
 <p align="center">
-  <a href="https://github.com/BirkirEmil/home_tank_tracker"><img src="assets/repo-1.svg" width="49%" alt="home_tank_tracker"></a>
-  <a href="https://github.com/BirkirEmil/home_library"><img src="assets/repo-2.svg" width="49%" alt="home_library"></a>
-  <a href="https://github.com/BirkirEmil/HR_Semester_Project_1"><img src="assets/repo-3.svg" width="49%" alt="HR_Semester_Project_1"></a>
+  <a href="https://github.com/BirkirEmil/BirkirEmil"><img src="assets/repo-1.svg" width="49%" alt="BirkirEmil"></a>
+  <a href="https://github.com/BirkirEmil/home_tank_tracker"><img src="assets/repo-2.svg" width="49%" alt="home_tank_tracker"></a>
+  <a href="https://github.com/BirkirEmil/home_library"><img src="assets/repo-3.svg" width="49%" alt="home_library"></a>
 </p>
 
 <p align="center">
