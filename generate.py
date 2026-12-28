@@ -31,15 +31,14 @@ THEME = os.environ.get("PROFILE_THEME", "purple")  # "purple" or "green"
 # Name shown in the big pixel lettering and the terminal prompt. Letters available:
 # b i r k m e l and "_" (more can be added to GLYPHS). Links and @handle still use your real username.
 DISPLAY_NAME = "birkir_emil"
-
-TITLE = "Python developer"
+TITLE = "University Student"
 LOCATION = "Iceland"
-BIO = "Currently a University student in CS at RU with a BSc in psychology"
+BIO = "Studying CS at RU with a BSc in psychology"
 BIO_MAX = 63  # characters shown in the git-log line before "..."
 
 # ---- which repositories appear under "Projects" ----------------------------
 # 1) Put exact repo names here to choose them yourself (order is kept):
-#        FEATURED_REPOS = ["home_library", "home_tank_tracker"]
+FEATURED_REPOS = ["home_library", "home_tank_tracker"]
 #    Leave it empty to let the script pick.
 FEATURED_REPOS: list[str] = []
 # 2) When FEATURED_REPOS is empty: use the repos you pinned on your GitHub
