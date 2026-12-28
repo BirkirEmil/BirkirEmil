@@ -28,14 +28,18 @@ USER = os.environ.get("PROFILE_USER", "BirkirEmil")
 TOKEN = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 THEME = os.environ.get("PROFILE_THEME", "purple")  # "purple" or "green"
 
-TITLE = "University Student"
+# Name shown in the big pixel lettering and the terminal prompt. Letters available:
+# b i r k m e l and "_" (more can be added to GLYPHS). Links and @handle still use your real username.
+DISPLAY_NAME = "birkir_emil"
+
+TITLE = "Python developer"
 LOCATION = "Iceland"
-BIO = "Studying CS at RU with a BSc in psychology"
+BIO = "Currently a University student in CS at RU with a BSc in psychology"
 BIO_MAX = 63  # characters shown in the git-log line before "..."
 
 # ---- which repositories appear under "Projects" ----------------------------
 # 1) Put exact repo names here to choose them yourself (order is kept):
-FEATURED_REPOS = ["home_library", "home_tank_tracker"]
+#        FEATURED_REPOS = ["home_library", "home_tank_tracker"]
 #    Leave it empty to let the script pick.
 FEATURED_REPOS: list[str] = []
 # 2) When FEATURED_REPOS is empty: use the repos you pinned on your GitHub
@@ -378,6 +382,7 @@ GLYPHS = {
     "m": [".....", ".....", "XX.X.", "X.X.X", "X.X.X", "X.X.X", "X.X.X"],
     "e": [".....", ".....", ".XXX.", "X...X", "XXXXX", "X....", ".XXXX"],
     "l": [".XX..", "..X..", "..X..", "..X..", "..X..", "..X..", ".XXX."],
+    "_": [".....", ".....", ".....", ".....", ".....", ".....", "XXXXX"],
 }
 BLANK = ["....."] * 7
 
@@ -426,7 +431,7 @@ def header_svg(grid):
             hot = lv >= 3
             b.append(R(24 + c * 9, 24 + r * 9, 8, LV[lv], pop=0.25 + dist * 0.09 + rnd.random() * 0.35,
                        tw=(((r * 5 + c * 3) % 30) / 10) if hot else None))
-    name = USER.lower()
+    name = (DISPLAY_NAME or USER).lower()
     prompt = f"~/{name} $ whoami"
     b.append(T(x0, 50, prompt, "m", 12, typ=(0.2, len(prompt))))
     b.append(G(f'<rect class="bl" x="{x0 + 8 + 7.3 * len(prompt):g}" y="40" width="7" height="13" '
@@ -442,7 +447,7 @@ def header_svg(grid):
     b.append(G(f'<circle cx="{x0 + 6}" cy="203" r="5" fill="none" stroke="{GREEN}" stroke-width="1.5"/>'
                f'<circle cx="{x0 + 6}" cy="203" r="1.6" fill="{GREEN}"/>', 2.6))
     b.append(T(x0 + 20, 208, LOCATION, "", 14, fade=2.6))
-    b.append(T(x0, 238, f"@{name}", "g", 12, fade=3.0))
+    b.append(T(x0, 238, f"@{USER.lower()}", "g", 12, fade=3.0))
     return svg(w, h, b, css=css)
 
 
